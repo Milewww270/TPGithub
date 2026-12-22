@@ -1,12 +1,14 @@
 package plusoumoins;
 
 import java.util.Scanner;
+import java.util.Random;
 
 public class PlusOuMoins {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int nombreSecret = 42;
+        Random hasard = new Random();
+        int nombreSecret = hasard.nextInt(100) + 1;
         int proposition = 0;
         int essais = 0;
 
